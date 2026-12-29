@@ -1,0 +1,268 @@
+{
+  "brand": {
+    "name": "Chothu Painter",
+    "subname": "Painting Services",
+    "tagline": "Professional painting work",
+    "logo": "/assets/logo.svg",
+    "phone": "+91 82090 06185",
+    "phoneLink": "+918209006185",
+    "secondaryPhone": "+91 96023 32173",
+    "secondaryPhoneLink": "+919602332173",
+    "email": "",
+    "gstin": "08ANVPB4146L1ZK",
+    "address": "Google Maps location",
+    "location": {
+      "latitude": 26.8103822,
+      "longitude": 75.5538354
+    },
+    "availability": "Open for enquiries",
+    "whatsapp": "https://wa.me/918209006185",
+    "safetyNote": "All pieces are made from Acacia wood and are safe for serving and cutting food."
+  },
+  "home": {
+    "eyebrow": "Hand-painted wood · Everyday heirlooms",
+    "title": "Small details.",
+    "italicTitle": "A little wonder.",
+    "description": "Hand-finished Acacia wood serveware, painted botanical accents and thoughtful home pieces—bringing safe, everyday use and craft to your table.",
+    "primaryButton": "Explore the collection",
+    "secondaryButton": "Meet Craft Edge",
+    "heroImage": "/assets/orchard-bloom-board.png",
+    "heroDetailImage": "/assets/citrus-grove-board.png"
+  },
+  "categories": [
+    "All",
+    "Serving Trays",
+    "Serving Boards",
+    "Tableware",
+    "Home Accents"
+  ],
+  "products": [
+    {
+      "id": "orchard-bloom-board",
+      "name": "Orchard in Bloom",
+      "subtitle": "Botanical serving board",
+      "category": "Serving Boards",
+      "material": "Premium Acacia wood",
+      "finish": "Fruit and floral hand-painted detail",
+      "image": "/assets/orchard-bloom-board.png",
+      "featured": true,
+      "description": "A long-grain wooden board illustrated with bright orchard fruit and delicate flowers. Its lively botanical artwork makes serving feel special and brings a cheerful accent to the kitchen."
+    },
+    {
+      "id": "garden-harvest-board",
+      "name": "Garden Harvest",
+      "subtitle": "Leaf-painted paddle board",
+      "category": "Serving Boards",
+      "material": "Premium Acacia wood",
+      "finish": "Leaf and garden hand-painted detail",
+      "image": "/assets/garden-harvest-board.png",
+      "featured": true,
+      "description": "A slim wooden board with a fresh green botanical motif and a warm, natural grain. A handy everyday piece that looks just as lovely set out on a counter."
+    },
+    {
+      "id": "petalwood-tissue-holder",
+      "name": "Petalwood",
+      "subtitle": "Floral tissue holder",
+      "category": "Home Accents",
+      "material": "Premium Acacia wood",
+      "finish": "Painted floral and seed detail",
+      "image": "/assets/petalwood-tissue-holder.png",
+      "featured": false,
+      "description": "A compact wooden tissue cover finished with small painted blossoms and warm seed-like details. A useful tabletop accent with a distinctly handcrafted feel."
+    },
+    {
+      "id": "tea-garden-serving-tray",
+      "name": "Tea Garden",
+      "subtitle": "Tea and snack serving set",
+      "category": "Serving Trays",
+      "material": "Premium Acacia wood",
+      "finish": "Natural grain with botanical accent",
+      "image": "/assets/tea-garden-serving-tray.png",
+      "featured": true,
+      "description": "A warm wooden tea-time arrangement with a matching cup and snack bowl. The simple floral accent adds a quiet handmade touch to everyday hosting."
+    },
+    {
+      "id": "blue-meadow-tea-tray",
+      "name": "Blue Meadow",
+      "subtitle": "Painted tea tray",
+      "category": "Serving Trays",
+      "material": "Premium Acacia wood",
+      "finish": "Blue floral hand-painted detail",
+      "image": "/assets/blue-meadow-tea-tray.png",
+      "featured": false,
+      "description": "A deep blue serving tray with a soft floral illustration, styled for an inviting cup of tea or a relaxed breakfast. Its rich color makes a striking contrast with natural wood."
+    },
+    {
+      "id": "ivory-bloom-bowl",
+      "name": "Ivory Bloom",
+      "subtitle": "Hand-painted serving bowl",
+      "category": "Tableware",
+      "material": "Premium Acacia wood",
+      "finish": "Large floral hand-painted detail",
+      "image": "/assets/ivory-bloom-bowl.png",
+      "featured": false,
+      "description": "A shallow wooden bowl with a single, expressive flower at its centre. Use it as a small serving piece or let the painted bloom stand on its own as tabletop art."
+    },
+    {
+      "id": "marigold-round-platter",
+      "name": "Marigold Moment",
+      "subtitle": "Round floral platter",
+      "category": "Tableware",
+      "material": "Premium Acacia wood",
+      "finish": "Colorful floral hand-painted detail",
+      "image": "/assets/marigold-round-platter.png",
+      "featured": true,
+      "description": "A generous round platter decorated with bright, painterly flowers. The natural wood surface frames the vibrant artwork beautifully for serving or display."
+    },
+    {
+      "id": "quiet-meadow-tray",
+      "name": "Quiet Meadow",
+      "subtitle": "Rectangular serving tray",
+      "category": "Serving Trays",
+      "material": "Premium Acacia wood",
+      "finish": "Natural grain with floral accents",
+      "image": "/assets/quiet-meadow-tray.png",
+      "featured": false,
+      "description": "A clean-lined rectangular tray with softly rounded corners and a small floral detail. The open grain and calm composition make it an easy fit for daily use."
+    },
+    {
+      "id": "evergreen-bloom-server",
+      "name": "Evergreen Bloom",
+      "subtitle": "Tiered tree-shaped server",
+      "category": "Home Accents",
+      "material": "Premium Acacia wood",
+      "finish": "Colorful hand-painted floral detail",
+      "image": "/assets/evergreen-bloom-server.png",
+      "featured": false,
+      "description": "A playful, tree-shaped wooden server with several small tiers and bright botanical painting. A conversation-starting piece for festive tables and seasonal displays."
+    },
+    {
+      "id": "citrus-grove-board",
+      "name": "Citrus Grove",
+      "subtitle": "Oval handled serving board",
+      "category": "Serving Boards",
+      "material": "Premium Acacia wood",
+      "finish": "Citrus and leaf hand-painted detail",
+      "image": "/assets/citrus-grove-board.png",
+      "featured": true,
+      "description": "An oval board with a practical integrated handle, painted with fresh citrus and leafy stems. A bright serving accent for breakfast, snacks or a relaxed gathering."
+    },
+    {
+      "id": "almond-blossom-board",
+      "name": "Almond Blossom",
+      "subtitle": "Small handled serving board",
+      "category": "Serving Boards",
+      "material": "Premium Acacia wood",
+      "finish": "Floral and seed hand-painted detail",
+      "image": "/assets/almond-blossom-board.png",
+      "featured": false,
+      "description": "A compact handled board with a delicate flower and warm-toned decorative details. Its petite format is well suited to small bites, condiments or countertop display."
+    },
+    {
+      "id": "everyday-nesting-trays",
+      "name": "Everyday Pair",
+      "subtitle": "Nesting tray set",
+      "category": "Serving Trays",
+      "material": "Premium Acacia wood",
+      "finish": "Natural wood finish",
+      "image": "/assets/everyday-nesting-trays.png",
+      "featured": true,
+      "description": "A pair of simple wooden trays in complementary sizes, designed to nest neatly when not in use. Their pared-back grain lets the form and joinery take centre stage."
+    },
+    {
+      "id": "saffron-vine-frame",
+      "name": "Saffron Vine",
+      "subtitle": "Decorative floral frame",
+      "category": "Home Accents",
+      "material": "Premium Acacia wood",
+      "finish": "Red and gold hand-painted border",
+      "image": "/assets/saffron-vine-frame.png",
+      "featured": false,
+      "description": "A bold red frame edged with a flowing golden botanical pattern. Its vivid border turns a favourite photograph or artwork into a warm focal point."
+    },
+    {
+      "id": "wildflower-round-plate",
+      "name": "Wildflower",
+      "subtitle": "Round decorative plate",
+      "category": "Tableware",
+      "material": "Premium Acacia wood",
+      "finish": "Single-flower hand-painted detail",
+      "image": "/assets/wildflower-round-plate.png",
+      "featured": false,
+      "description": "A dark round wooden plate accented with one delicate pink flower. The restrained composition celebrates the contrast between rich grain and a hand-painted bloom."
+    },
+    {
+      "id": "garden-party-tray",
+      "name": "Garden Party",
+      "subtitle": "Handled floral serving tray",
+      "category": "Serving Trays",
+      "material": "Premium Acacia wood",
+      "finish": "Multicolor floral hand-painted detail",
+      "image": "/assets/garden-party-tray.png",
+      "featured": true,
+      "description": "A generously sized tray with easy-grip cutout handles and a lively garden-inspired floral design. Made to bring a little color to shared meals and afternoon tea."
+    },
+    {
+      "id": "olive-stem-paddle-board",
+      "name": "Olive Stem",
+      "subtitle": "Paddle serving board",
+      "category": "Serving Boards",
+      "material": "Premium Acacia wood",
+      "finish": "Leaf hand-painted detail",
+      "image": "/assets/olive-stem-paddle-board.png",
+      "featured": false,
+      "description": "A sculpted paddle silhouette with a graceful green leaf motif and a hanging cord. Display it on the wall between uses or bring it to the table for serving."
+    },
+    {
+      "id": "twin-blossom-trays",
+      "name": "Twin Blossoms",
+      "subtitle": "Two-piece serving tray set",
+      "category": "Serving Trays",
+      "material": "Premium Acacia wood",
+      "finish": "Botanical hand-painted accents",
+      "image": "/assets/twin-blossom-trays.png",
+      "featured": true,
+      "description": "Two warm-grained trays in complementary sizes, each finished with its own delicate floral accent. A versatile pair for serving, organising or styling a tabletop."
+    },
+    {
+      "id": "white-blossom-platter",
+      "name": "White Blossom",
+      "subtitle": "Round wooden platter",
+      "category": "Tableware",
+      "material": "Premium Acacia wood",
+      "finish": "White floral hand-painted detail",
+      "image": "/assets/white-blossom-platter.png",
+      "featured": false,
+      "description": "A round platter with a natural flowing grain and a quiet white floral motif. Its simple palette makes it a graceful piece for both serving and display."
+    },
+    {
+      "id": "spring-meadow-frame",
+      "name": "Spring Meadow",
+      "subtitle": "Botanical picture frame",
+      "category": "Home Accents",
+      "material": "Premium Acacia wood",
+      "finish": "Green and pink floral hand-painted border",
+      "image": "/assets/spring-meadow-frame.png",
+      "featured": false,
+      "description": "A fresh green picture frame with hand-painted blossoms winding around its border. A cheerful way to give a favourite photograph a little extra character."
+    },
+    {
+      "id": "daisy-oval-platter",
+      "name": "Daisy Day",
+      "subtitle": "Oval floral platter",
+      "category": "Tableware",
+      "material": "Premium Acacia wood",
+      "finish": "White floral hand-painted detail",
+      "image": "/assets/daisy-oval-platter.png",
+      "featured": false,
+      "description": "An oval wooden platter decorated with a small cluster of white blossoms. The understated floral detail keeps the natural grain in focus and suits relaxed everyday serving."
+    }
+  ],
+  "story": {
+    "eyebrow": "The Craft Edge collection",
+    "title": "Made for sharing.",
+    "italicTitle": "Made to be kept.",
+    "description": "From painted serving boards to simple trays, every piece is handcrafted from Acacia wood—making it safe and durable for serving and cutting food, while bringing expressive detail and natural warmth to your table.",
+    "image": "/assets/twin-blossom-trays.png"
+  }
+}
